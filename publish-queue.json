@@ -261,7 +261,8 @@
   },
   {
     "draft": "drafts/panneau-solaire-bifacial-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-01T05:16:17.618808Z"
   },
   {
     "draft": "drafts/batterie-gel-solaire-prix-2026-10-17.md",
