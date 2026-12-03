@@ -271,7 +271,8 @@
   },
   {
     "draft": "drafts/panneau-solaire-1000w-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-03T16:57:27.969282Z"
   },
   {
     "draft": "drafts/cable-solaire-mc4-2026-10-17.md",
