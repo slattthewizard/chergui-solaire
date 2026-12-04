@@ -276,7 +276,8 @@
   },
   {
     "draft": "drafts/cable-solaire-mc4-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-04T22:13:53.188109Z"
   },
   {
     "draft": "drafts/generateur-solaire-portable-2026-10-17.md",
