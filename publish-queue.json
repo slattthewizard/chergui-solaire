@@ -286,7 +286,8 @@
   },
   {
     "draft": "drafts/installation-chauffe-eau-solaire-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-06T22:07:30.011447Z"
   },
   {
     "draft": "drafts/onduleur-monophase-triphase-2026-10-17.md",
