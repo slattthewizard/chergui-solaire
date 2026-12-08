@@ -291,7 +291,8 @@
   },
   {
     "draft": "drafts/onduleur-monophase-triphase-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-08T03:51:45.159989Z"
   },
   {
     "draft": "drafts/fiche-technique-onduleur-2026-10-17.md",
