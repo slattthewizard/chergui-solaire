@@ -296,7 +296,8 @@
   },
   {
     "draft": "drafts/fiche-technique-onduleur-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-09T01:01:56.268957Z"
   },
   {
     "draft": "drafts/petit-panneau-solaire-2026-10-17.md",
