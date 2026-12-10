@@ -301,7 +301,8 @@
   },
   {
     "draft": "drafts/petit-panneau-solaire-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-10T05:20:28.566202Z"
   },
   {
     "draft": "drafts/piscine-solaire-2026-10-17.md",
