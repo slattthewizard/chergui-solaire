@@ -306,7 +306,8 @@
   },
   {
     "draft": "drafts/piscine-solaire-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:21:56.152913Z"
   },
   {
     "draft": "drafts/coffret-dc-ac-protections-2026-10-17.md",
