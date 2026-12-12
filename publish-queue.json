@@ -311,7 +311,8 @@
   },
   {
     "draft": "drafts/coffret-dc-ac-protections-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-12T07:18:18.054751Z"
   },
   {
     "draft": "drafts/fiche-technique-panneau-solaire-2026-10-17.md",
