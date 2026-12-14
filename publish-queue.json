@@ -321,7 +321,8 @@
   },
   {
     "draft": "drafts/dimensionnement-pompage-solaire-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-14T05:22:12.265486Z"
   },
   {
     "draft": "drafts/ensoleillement-maroc-par-ville-2026-10-17.md",
