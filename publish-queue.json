@@ -326,7 +326,8 @@
   },
   {
     "draft": "drafts/ensoleillement-maroc-par-ville-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-15T11:44:42.782696Z"
   },
   {
     "draft": "drafts/panneaux-solaires-nuit-nuages-2026-10-17.md",
