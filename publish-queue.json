@@ -346,7 +346,8 @@
   },
   {
     "draft": "drafts/panneaux-solaires-appartement-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-18T19:20:48.847480Z"
   },
   {
     "draft": "drafts/installation-solaire-10-kw-2026-10-17.md",
