@@ -356,7 +356,8 @@
   },
   {
     "draft": "drafts/frigo-solaire-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-20T18:56:52.243399Z"
   },
   {
     "draft": "drafts/chauffe-eau-solaire-tube-sous-vide-2026-10-17.md",
