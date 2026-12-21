@@ -361,7 +361,8 @@
   },
   {
     "draft": "drafts/chauffe-eau-solaire-tube-sous-vide-2026-10-17.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-21T22:17:03.714665Z"
   },
   {
     "draft": "drafts/securite-panneaux-solaires-incendie-2026-10-17.md",
